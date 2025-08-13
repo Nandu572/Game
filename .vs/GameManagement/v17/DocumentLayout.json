@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nandu\\Downloads\\GameManagement\\GameManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFCB7E3-D64E-BAAE-BBD3-CFD54949F46E}|GameManagement.csproj|c:\\users\\nandu\\downloads\\gamemanagement\\gamemanagement\\controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFCB7E3-D64E-BAAE-BBD3-CFD54949F46E}|GameManagement.csproj|solutionrelative:controllers\\gamescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFCB7E3-D64E-BAAE-BBD3-CFD54949F46E}|GameManagement.csproj|c:\\users\\nandu\\downloads\\gamemanagement\\gamemanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ABFCB7E3-D64E-BAAE-BBD3-CFD54949F46E}|GameManagement.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFCB7E3-D64E-BAAE-BBD3-CFD54949F46E}|GameManagement.csproj|c:\\users\\nandu\\downloads\\gamemanagement\\gamemanagement\\model\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFCB7E3-D64E-BAAE-BBD3-CFD54949F46E}|GameManagement.csproj|solutionrelative:model\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFCB7E3-D64E-BAAE-BBD3-CFD54949F46E}|GameManagement.csproj|c:\\users\\nandu\\downloads\\gamemanagement\\gamemanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFCB7E3-D64E-BAAE-BBD3-CFD54949F46E}|GameManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GamesController.cs",
+              "DocumentMoniker": "C:\\Users\\nandu\\Downloads\\GameManagement\\GameManagement\\Controllers\\GamesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GamesController.cs",
+              "ToolTip": "C:\\Users\\nandu\\Downloads\\GameManagement\\GameManagement\\Controllers\\GamesController.cs",
+              "RelativeToolTip": "Controllers\\GamesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T05:42:46.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\nandu\\Downloads\\GameManagement\\GameManagement\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\nandu\\Downloads\\GameManagement\\GameManagement\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-09T15:23:23.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nandu\\Downloads\\GameManagement\\GameManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\nandu\\Downloads\\GameManagement\\GameManagement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:23:01.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\nandu\\Downloads\\GameManagement\\GameManagement\\Model\\Game.cs",
+              "RelativeDocumentMoniker": "Model\\Game.cs",
+              "ToolTip": "C:\\Users\\nandu\\Downloads\\GameManagement\\GameManagement\\Model\\Game.cs",
+              "RelativeToolTip": "Model\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:18:41.177Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
